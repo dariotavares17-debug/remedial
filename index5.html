@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonrisas Dentales</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      background: #eef7ff;
+    }
+
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-title {
+      font-weight: bold;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .service-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    /* Ocultar sidebar */
+    @media(max-width: 768px) {
+      .sidebar {
+        display: none;
+      }
+    }
+
+    footer {
+      background: #003366;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+      text-align: center;
+    }
+
+
+    @media(max-width:500px){
+
+      /* Ocultar subtítulo del header */
+      header p{
+        display:none;
+      }
+
+      /* Ocultar la tercera imagen (Blanqueamiento) */
+      .service-img:nth-child(1){
+        display:block;
+      }
+
+      .row .col-md-4:nth-child(3){
+        display:none;
+      }
+
+      /* Ocultar columna Duración en tabla */
+      table th:nth-child(3),
+      table td:nth-child(3){
+        display:none;
+      }
+
+      /* Simplificar footer: dejar solo primera frase */
+      footer{
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sonrisas Dentales</h1>
+  <p>Cuidado profesional para tu sonrisa</p>
+</header>
+
+<div class="container mt-4">
+
+  <div class="row">
+    
+    <!-- Sidebar -->
+    <div class="col-md-3 sidebar">
+      <h4>Servicios</h4>
+      <ul class="list-group">
+        <li class="list-group-item">Limpieza dental</li>
+        <li class="list-group-item">Resinas</li>
+        <li class="list-group-item">Ortodoncia</li>
+        <li class="list-group-item">Extracciones</li>
+      </ul>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="col-md-9">
+
+      <!-- Servicios con imágenes -->
+      <h2 class="mb-3">Nuestros Servicios</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <p class="product-title">Limpieza Dental</p>
+          <img src="image/dental.jpg" class="service-img">
+        </div>
+
+        <div class="col-md-4">
+          <p class="product-title">Ortodoncia</p>
+          <img src="image/odonto.jpg" class="service-img">
+        </div>
+
+        <div class="col-md-4">
+          <p class="product-title">Blanqueamiento</p>
+          <img src="image/blanqueamento.jpg" class="service-img">
+        </div>
+
+      </div>
+
+      <hr class="my-5">
+
+      <!-- Listas -->
+      <h2>¿Por qué elegirnos?</h2>
+
+      <h5>Ventajas (lista ordenada):</h5>
+      <ol>
+        <li>Equipo profesional certificado</li>
+        <li>Instalaciones modernas y sanitizadas</li>
+        <li>Materiales de alta calidad</li>
+      </ol>
+
+      <h5>Incluye (lista no ordenada):</h5>
+      <ul>
+        <li>Diagnóstico gratis</li>
+        <li>Atención personalizada</li>
+        <li>Recordatorios de cita</li>
+      </ul>
+
+      <hr class="my-5">
+
+      <!-- Tabla -->
+      <h2>Tabla de Precios</h2>
+
+      <table class="table table-bordered table-striped mt-3">
+        <thead class="table-primary">
+          <tr>
+            <th>Servicio</th>
+            <th>Precio</th>
+            <th>Duración</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Limpieza Dental</td>
+            <td>$500</td>
+            <td>45 min</td>
+          </tr>
+          <tr>
+            <td>Resina</td>
+            <td>$650</td>
+            <td>30 min</td>
+          </tr>
+          <tr>
+            <td>Ortodoncia (mensualidad)</td>
+            <td>$800</td>
+            <td>30 min</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2025 Sonrisas Dentales — Tu salud bucal es nuestra prioridad
+</footer>
+
+</body>
+</html>

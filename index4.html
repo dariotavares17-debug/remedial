@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova - Innovación Tecnológica</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body{
+            background-color: #ffffff;
+        }
+
+        main{
+            width: 100%;
+            min-height: 100vh;
+            padding: 50px;
+            display: flex;
+            flex-direction: column;
+            background-color: #1c1c1c;
+            color: white;
+            align-items: center;
+        }
+
+        header{
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        #logo{
+            width: 80px;
+        }
+
+        nav ul{
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ul li a{
+            text-decoration: none;
+            color: #eee;
+            font-size: 1.1em;
+        }
+
+        /* CONTENIDO */
+        #contenido{
+            width: 80%;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        #contenido h2{
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+
+        #contenido p{
+            font-size: 1.1em;
+            color: #ccc;
+        }
+
+        /* GALERÍA */
+        .galeria{
+            width: 90%;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+
+        .item{
+            text-align: center;
+            width: 250px;
+        }
+
+        .item h3{
+            margin-bottom: 10px;
+            color: #ffa726;
+        }
+
+        .item img{
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        /* TABLA */
+        table{
+            width: 80%;
+            border-collapse: collapse;
+            margin-top: 40px;
+            font-size: 1.1em;
+        }
+
+        table th, table td{
+            padding: 12px;
+            border: 1px solid #444;
+        }
+
+        table th{
+            background-color: #333;
+            color: #ffa726;
+        }
+
+        table tr:nth-child(even){
+            background-color: #2a2a2a;
+        }
+
+        table tr:nth-child(odd){
+            background-color: #1f1f1f;
+        }
+
+        /* FOOTER */
+        footer{
+            width: 100%;
+            margin-top: 60px;
+            padding: 40px 0;
+            background-color: #111;
+            color: #bbb;
+            text-align: center;
+            border-top: 2px solid #333;
+        }
+
+        footer h3{
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            color: #e0e0e0;
+        }
+
+        .toggleMenu{ display: none; }
+
+
+        @media(max-width:500px){
+
+            header nav ul{
+                display: none;
+            }
+            .galeria .item:nth-child(3){
+                display: none;
+            }
+            table th:nth-child(3),
+            table td:nth-child(3){
+                display: none;
+            }
+
+            footer p{
+                display: none;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+<main>
+
+    <!-- HEADER -->
+    <header>
+        <img id="logo" src="image/tecno.png" alt="Tech logo">
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Comparaciones</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO -->
+    <section id="contenido">
+        <h2>TechNova</h2>
+        <p>Explora lo último en innovación tecnológica. Comparativas, productos y avances que están transformando el mundo.</p>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="galeria">
+        
+        <div class="item">
+            <h3>Smartphone Ultra X</h3>
+            <img src="image/altagama.jpg" alt="Smartphone">
+        </div>
+
+        <div class="item">
+            <h3>Laptop NovaBook</h3>
+            <img src="image/lap.jpg" alt="Laptop">
+        </div>
+
+        <div class="item">
+            <h3>Auriculares ProSound</h3>
+            <img src="image/audi.jpg" alt="Audífonos">
+        </div>
+
+    </section>
+
+    <!-- TABLA -->
+    <table>
+        <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Garantía</th>
+        </tr>
+
+        <tr>
+            <td>Smartphone Ultra X</td>
+            <td>$12,500</td>
+            <td>2 años</td>
+        </tr>
+
+        <tr>
+            <td>Laptop NovaBook</td>
+            <td>$18,900</td>
+            <td>1 año</td>
+        </tr>
+
+        <tr>
+            <td>Auriculares ProSound</td>
+            <td>$2,899</td>
+            <td>6 meses</td>
+        </tr>
+    </table>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>TechNova</h3>
+        <p>Innovación, calidad y tecnología al alcance de todos.</p>
+        <p>&copy; 2025 TechNova. Todos los derechos reservados.</p>
+        <p>Contacto: soporte@technova.com | Tel: (477) 123 45 67</p>
+    </footer>
+
+</main>
+
+</body>
+</html>

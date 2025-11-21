@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Aroma</title>
+
+    <!-- ESTILOS INTERNOS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #3e2723;
+            color: #ffe0b2;
+            text-align: center;
+        }
+
+        header {
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+        }
+
+        /* MENÚ CON BOTONES */
+        nav.menu {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        nav.menu button {
+            background-color: #4e342e;
+            border: none;
+            color: #ffe0b2;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: 0.2s;
+        }
+
+        nav.menu button:hover {
+            background-color: #6d4c41;
+            transform: scale(1.05);
+        }
+
+        /* ÍCONOS */
+        #iconos {
+            margin-top: 40px;
+        }
+
+        #iconos img {
+            width: 100px;
+            margin: 10px;
+        }
+
+        /* TARJETAS DE PRODUCTO */
+        #productos {
+            margin-top: 60px;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        #productos h2 {
+            font-size: 2.4em;
+            margin-bottom: 25px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #4e342e;
+            padding: 20px;
+            width: 260px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.4);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #ffe0b2;
+            margin-top: 15px;
+        }
+
+        .card p {
+            color: #fff3e0;
+        }
+
+
+        @media(max-width:500px){
+
+            /* Ocultar la sección de íconos */
+            #iconos {
+                display: none;
+            }
+
+            /* Ocultar botones del menú: Snacks y Promos */
+            nav.menu button:nth-child(3),  /* Snacks */
+            nav.menu button:nth-child(4) { /* Promos */
+                display: none;
+            }
+
+            /* Ocultar descripciones dentro de las tarjetas */
+            .card p {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cafetería Aroma</h1>
+        <p>El mejor café para despertar tus sentidos</p>
+
+        <!-- MENÚ EN BOTONES -->
+        <nav class="menu">
+            <button>Inicio</button>
+            <button>Café</button>
+            <button>Snacks</button>   <!-- ocultado en móvil -->
+            <button>Promos</button>   <!-- ocultado en móvil -->
+            <button>Contacto</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ÍCONOS (OCULTADOS EN MÓVIL) -->
+        <section id="iconos">
+            <img src="image/cafe.png">
+            <img src="image/capu.png">
+            <img src="image/caliente.png">
+        </section>
+
+        <!-- 🔥 PRODUCTOS 🔥 -->
+        <section id="productos">
+            <h2>Nuestros Productos</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="image/capuccino.jpg">
+                    <h3>Capuccino</h3>
+                    <p>Espuma suave con un toque de cacao.</p> <!-- ocultado en móvil -->
+                </div>
+
+                <div class="card">
+                    <img src="image/vainilla.jpg">
+                    <h3>Latte Vainilla</h3>
+                    <p>Cremoso y dulce, perfecto para cualquier momento.</p> <!-- ocultado en móvil -->
+                </div>
+
+                <div class="card">
+                    <img src="image/panini.jpg">
+                    <h3>Panini Clásico</h3>
+                    <p>Pan artesanal con queso fundido y toque italiano.</p> <!-- ocultado en móvil -->
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

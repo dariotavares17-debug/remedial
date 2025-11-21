@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria Mi Mascota</title>
+    <link rel="stylesheet" href="css/miStyle.css">
+
+    <style>
+ 
+        @media(max-width:500px){
+
+            /* Ocultar texto bajo el título del header */
+            .header p{
+                display:none;
+            }
+
+            /* Ocultar imagen del HERO */
+            .hero img{
+                display:none;
+            }
+
+            /* Ocultar la 3ra tarjeta de servicios (Estética) */
+            .servicios .cards .card:nth-child(3){
+                display:none;
+            }
+
+            /* Ocultar al segundo veterinario */
+            .equipo .cards .card:nth-child(2){
+                display:none;
+            }
+
+            /* Ocultar la dirección en contacto */
+            #contacto p:nth-child(3){
+                display:none;
+            }
+
+            /* Footer reducido */
+            .footer p{
+                font-size: 13px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <h1>Veterinaria Mi Mascota</h1>
+        <p>Cuidamos a quienes más quieres</p>
+    </header>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#equipo">Nuestro Equipo</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <img src="image/patitas.jpg" alt="Veterinario con perro">
+        <div class="hero-text">
+            <h2>Atención profesional para tu mascota</h2>
+            <p>24/7 emergencias y consultas generales.</p>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="servicios">
+        <h2>Servicios</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="image/consu.jpg" alt="Consulta veterinaria">
+                <h3>Consultas</h3>
+                <p>Revisiones generales, diagnósticos y seguimiento personalizado.</p>
+            </div>
+
+            <div class="card">
+                <img src="image/consultas.jpg" alt="Vacunación mascotas">
+                <h3>Vacunación</h3>
+                <p>Esquemas completos para perros, gatos y animales exóticos.</p>
+            </div>
+
+            <div class="card">
+                <img src="image/este.jpg" alt="Estética canina">
+                <h3>Estética</h3>
+                <p>Baño, corte de pelo, limpieza dental y más.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section id="equipo" class="equipo">
+        <h2>Nuestro Equipo</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="image/veterinaria.jpg" alt="Veterinaria">
+                <h3>Dra. Sofía Ramírez</h3>
+                <p>Especialista en medicina felina y cirugía general.</p>
+            </div>
+
+            <div class="card">
+                <img src="image/veterinario.jpg" alt="Veterinario">
+                <h3>Dr. Manuel Torres</h3>
+                <p>Experto en comportamiento animal y rehabilitación.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <p>477-000-1122</p>
+        <p> Blvd. Mascotas #123, León, Gto.</p>
+        <p>contacto@veterinariamimascota.com</p>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 Veterinaria Mi Mascota — Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
